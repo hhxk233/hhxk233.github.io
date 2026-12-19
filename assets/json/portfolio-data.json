@@ -2,86 +2,86 @@
   "schemaVersion": 2,
   "status": "partial",
   "baselineDate": "2026-02-02",
-  "asOfDate": "2026-12-17",
+  "asOfDate": "2026-12-18",
   "transactionAsOfDate": "2026-10-09",
   "latestTradingDate": "2026-12-17",
-  "generatedAt": "2026-12-18T02:28:20.104Z",
+  "generatedAt": "2026-12-19T02:18:04.078Z",
   "performanceStatus": "ready",
   "performanceSource": "reconstructed-activity",
   "performanceMethod": "Net investment profit/loss as a percentage of net funding at the report cutoff (fixed scale).",
   "performanceMessage": "Reconstructed daily at market close, assuming zero opening balances. Includes realized gains/losses, dividends, interest, taxes and fees; removes cash and security transfers. May differ from the broker's chart. Fractional receipts were reconciled within the report's displayed precision. After 2026-10-09, valuations assume unchanged holdings and cash; only market prices are updated.",
   "summary": {
-    "accountReturnPct": -6.006736,
-    "unrealizedReturnPct": -5.02,
-    "holdingsDayChangePct": 2.16,
+    "accountReturnPct": -5.159911,
+    "unrealizedReturnPct": -3.93,
+    "holdingsDayChangePct": 3.33,
     "holdingsCount": 11
   },
   "holdings": [
     {
       "ticker": "VTI",
       "name": "Vanguard Morningstar Total Stock Market ETF",
-      "weightPct": 30.17,
+      "weightPct": 29.83,
       "currentReturnPct": 0.89
     },
     {
       "ticker": "JEPQ",
       "name": "J.P. Morgan Exchange-Traded Fund Trust JPMorgan Nasdaq Equity Premium Income ETF",
-      "weightPct": 17.92,
-      "currentReturnPct": -11.68
+      "weightPct": 18.32,
+      "currentReturnPct": -8.66
     },
     {
       "ticker": "SCHD",
       "name": "Schwab US Dividend Equity ETF",
-      "weightPct": 10.81,
+      "weightPct": 10.68,
       "currentReturnPct": 6.69
     },
     {
       "ticker": "VXUS",
       "name": "Vanguard Total International Stock ETF",
-      "weightPct": 10.27,
+      "weightPct": 10.15,
       "currentReturnPct": -6.67
     },
     {
       "ticker": "QQQM",
       "name": "Invesco Exchange-Traded Fund Trust II Invesco NASDAQ 100 ETF",
-      "weightPct": 7.85,
-      "currentReturnPct": -10.57
+      "weightPct": 8.11,
+      "currentReturnPct": -6.55
     },
     {
       "ticker": "VGT",
       "name": "Vanguard Information Technology ETF",
-      "weightPct": 6.16,
+      "weightPct": 6.09,
       "currentReturnPct": -16.63
     },
     {
       "ticker": "LVHI",
       "name": "Franklin International Low Volatility High Dividend Index ETF",
-      "weightPct": 5.23,
-      "currentReturnPct": 1.14
+      "weightPct": 5.21,
+      "currentReturnPct": 1.87
     },
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing",
-      "weightPct": 5.17,
+      "weightPct": 5.11,
       "currentReturnPct": -8.16
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Class A",
-      "weightPct": 3.17,
+      "weightPct": 3.14,
       "currentReturnPct": -5.45
     },
     {
       "ticker": "NASA",
       "name": "Tema Space Innovators ETF",
-      "weightPct": 1.75,
-      "currentReturnPct": -22.61
+      "weightPct": 1.82,
+      "currentReturnPct": -18.69
     },
     {
       "ticker": "SPCX",
       "name": "SpaceX",
-      "weightPct": 1.5,
-      "currentReturnPct": 9.04
+      "weightPct": 1.54,
+      "currentReturnPct": 12.9
     }
   ],
   "performance": [
@@ -1359,7 +1359,11 @@
     },
     {
       "date": "2026-12-17",
-      "returnPct": -6.006736
+      "returnPct": -5.159911
+    },
+    {
+      "date": "2026-12-18",
+      "returnPct": -5.159911
     }
   ],
   "failedTickers": [],
