@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "status": "partial",
   "baselineDate": "2026-02-02",
-  "asOfDate": "2026-12-19",
+  "asOfDate": "2026-12-20",
   "transactionAsOfDate": "2026-10-09",
   "latestTradingDate": "2026-12-18",
-  "generatedAt": "2026-12-20T01:59:14.235Z",
+  "generatedAt": "2026-12-21T02:18:30.353Z",
   "performanceStatus": "ready",
   "performanceSource": "reconstructed-activity",
   "performanceMethod": "Net investment profit/loss as a percentage of net funding at the report cutoff (fixed scale).",
@@ -1367,6 +1367,10 @@
     },
     {
       "date": "2026-12-19",
+      "returnPct": -4.470322
+    },
+    {
+      "date": "2026-12-20",
       "returnPct": -4.470322
     }
   ],
