@@ -2,86 +2,86 @@
   "schemaVersion": 2,
   "status": "partial",
   "baselineDate": "2026-02-02",
-  "asOfDate": "2026-12-28",
+  "asOfDate": "2026-12-29",
   "transactionAsOfDate": "2026-10-09",
-  "latestTradingDate": "2026-12-28",
-  "generatedAt": "2026-12-29T04:41:44.778Z",
+  "latestTradingDate": "2026-12-29",
+  "generatedAt": "2026-12-30T03:33:27.942Z",
   "performanceStatus": "ready",
   "performanceSource": "reconstructed-activity",
   "performanceMethod": "Net investment profit/loss as a percentage of net funding at the report cutoff (fixed scale).",
   "performanceMessage": "Reconstructed daily at market close, assuming zero opening balances. Includes realized gains/losses, dividends, interest, taxes and fees; removes cash and security transfers. May differ from the broker's chart. Fractional receipts were reconciled within the report's displayed precision. After 2026-10-09, valuations assume unchanged holdings and cash; only market prices are updated.",
   "summary": {
-    "accountReturnPct": -3.746992,
-    "unrealizedReturnPct": -2.12,
-    "holdingsDayChangePct": -0.18,
+    "accountReturnPct": -4.01911,
+    "unrealizedReturnPct": -2.47,
+    "holdingsDayChangePct": -0.36,
     "holdingsCount": 11
   },
   "holdings": [
     {
       "ticker": "VTI",
       "name": "Vanguard Morningstar Total Stock Market ETF",
-      "weightPct": 30.04,
-      "currentReturnPct": 3.53
+      "weightPct": 30.05,
+      "currentReturnPct": 3.18
     },
     {
       "ticker": "JEPQ",
       "name": "J.P. Morgan Exchange-Traded Fund Trust JPMorgan Nasdaq Equity Premium Income ETF",
-      "weightPct": 18.32,
-      "currentReturnPct": -6.92
+      "weightPct": 18.33,
+      "currentReturnPct": -7.19
     },
     {
       "ticker": "SCHD",
       "name": "Schwab US Dividend Equity ETF",
-      "weightPct": 10.87,
-      "currentReturnPct": 10.62
+      "weightPct": 10.92,
+      "currentReturnPct": 10.75
     },
     {
       "ticker": "VXUS",
       "name": "Vanguard Total International Stock ETF",
-      "weightPct": 9.91,
-      "currentReturnPct": -7.17
+      "weightPct": 9.93,
+      "currentReturnPct": -7.34
     },
     {
       "ticker": "QQQM",
       "name": "Invesco Exchange-Traded Fund Trust II Invesco NASDAQ 100 ETF",
-      "weightPct": 8.1,
-      "currentReturnPct": -4.97
+      "weightPct": 8.08,
+      "currentReturnPct": -5.53
     },
     {
       "ticker": "VGT",
       "name": "Vanguard Information Technology ETF",
-      "weightPct": 6.07,
-      "currentReturnPct": -15.36
+      "weightPct": 6.06,
+      "currentReturnPct": -15.81
     },
     {
       "ticker": "LVHI",
       "name": "Franklin International Low Volatility High Dividend Index ETF",
-      "weightPct": 5.3,
-      "currentReturnPct": 5.57
+      "weightPct": 5.33,
+      "currentReturnPct": 5.79
     },
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing",
-      "weightPct": 4.89,
-      "currentReturnPct": -10.48
+      "weightPct": 4.83,
+      "currentReturnPct": -11.88
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Class A",
-      "weightPct": 3.19,
-      "currentReturnPct": -1.99
+      "weightPct": 3.15,
+      "currentReturnPct": -3.55
     },
     {
       "ticker": "NASA",
       "name": "Tema Space Innovators ETF",
       "weightPct": 1.78,
-      "currentReturnPct": -18.93
+      "currentReturnPct": -19.01
     },
     {
       "ticker": "SPCX",
       "name": "SpaceX",
       "weightPct": 1.53,
-      "currentReturnPct": 14.42
+      "currentReturnPct": 14.44
     }
   ],
   "performance": [
@@ -231,119 +231,119 @@
     },
     {
       "date": "2026-03-10",
-      "returnPct": 56.208831
+      "returnPct": -1.448211
     },
     {
       "date": "2026-03-11",
-      "returnPct": 50.671841
+      "returnPct": -1.163971
     },
     {
       "date": "2026-03-12",
-      "returnPct": 46.535618
+      "returnPct": -2.123521
     },
     {
       "date": "2026-03-13",
-      "returnPct": 47.093412
+      "returnPct": -2.592584
     },
     {
       "date": "2026-03-14",
-      "returnPct": 47.093412
+      "returnPct": -2.592584
     },
     {
       "date": "2026-03-15",
-      "returnPct": 47.093412
+      "returnPct": -2.592584
     },
     {
       "date": "2026-03-16",
-      "returnPct": 48.396898
+      "returnPct": -1.822994
     },
     {
       "date": "2026-03-17",
-      "returnPct": 48.24433
+      "returnPct": -1.427427
     },
     {
       "date": "2026-03-18",
-      "returnPct": 43.410772
+      "returnPct": -2.436524
     },
     {
       "date": "2026-03-19",
-      "returnPct": 39.461266
+      "returnPct": -2.84275
     },
     {
       "date": "2026-03-20",
-      "returnPct": 33.55456
+      "returnPct": -4.37686
     },
     {
       "date": "2026-03-21",
-      "returnPct": 33.55456
+      "returnPct": -4.37686
     },
     {
       "date": "2026-03-22",
-      "returnPct": 33.55456
+      "returnPct": -4.37686
     },
     {
       "date": "2026-03-23",
-      "returnPct": 45.858125
+      "returnPct": -3.406095
     },
     {
       "date": "2026-03-24",
-      "returnPct": 36.607932
+      "returnPct": -4.135331
     },
     {
       "date": "2026-03-25",
-      "returnPct": 36.852612
+      "returnPct": -3.792772
     },
     {
       "date": "2026-03-26",
-      "returnPct": 31.651709
+      "returnPct": -4.902263
     },
     {
       "date": "2026-03-27",
-      "returnPct": 27.981026
+      "returnPct": -5.985338
     },
     {
       "date": "2026-03-28",
-      "returnPct": 27.981026
+      "returnPct": -5.985338
     },
     {
       "date": "2026-03-29",
-      "returnPct": 27.981026
+      "returnPct": -5.985338
     },
     {
       "date": "2026-03-30",
-      "returnPct": 29.391747
+      "returnPct": -6.261723
     },
     {
       "date": "2026-03-31",
-      "returnPct": 34.303905
+      "returnPct": -4.330476
     },
     {
       "date": "2026-04-01",
-      "returnPct": 31.156964
+      "returnPct": -3.934137
     },
     {
       "date": "2026-04-02",
-      "returnPct": 29.107338
+      "returnPct": -4.072423
     },
     {
       "date": "2026-04-03",
-      "returnPct": 29.107338
+      "returnPct": -4.072423
     },
     {
       "date": "2026-04-04",
-      "returnPct": 29.107338
+      "returnPct": -4.072423
     },
     {
       "date": "2026-04-05",
-      "returnPct": 29.107338
+      "returnPct": -4.072423
     },
     {
       "date": "2026-04-06",
-      "returnPct": 27.314779
+      "returnPct": -3.910928
     },
     {
       "date": "2026-04-07",
-      "returnPct": 27.229353
+      "returnPct": -4.079997
     },
     {
       "date": "2026-04-08",
@@ -1404,6 +1404,10 @@
     {
       "date": "2026-12-28",
       "returnPct": -3.746992
+    },
+    {
+      "date": "2026-12-29",
+      "returnPct": -4.01911
     }
   ],
   "failedTickers": [],
